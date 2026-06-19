@@ -1,0 +1,13 @@
+.DS_Store
+/.build
+/Packages
+/.swiftpm
+/Package.resolved
+/DerivedData
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/
+.netrc
